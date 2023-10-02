@@ -11,4 +11,4 @@ Electronic component cutting bot is basically a machine which cuts the given com
 * It ensures extreme precision as well as speed and efficiency.
 
 ### Electronic component cutting bot model
-<img src="https://github.com/Q-Division-2023-2024-Odd/Repo-3/assets/146209093/9554a0b3-cea7-4d8b-9e34-bb05403dc669" width="500" height="500">
+<img src="https://github.com/Q-Division-2023-2024-Odd/Repo-3/assets/146209093/9554a0b3-cea7-4d8b-9e34-bb05403dc669" width="400" height="400">
