@@ -10,7 +10,7 @@ Electronic component cutting bot is basically a machine which cuts the given com
 * These machines are built with robust construction and user-friendly interfaces, allowing for easy operation and minimal downtime. 
 * It ensures extreme precision as well as speed and efficiency.
 
-### Electronic component cutting machine
+### Electronic component cutting machine:
 <p align="center">
 <img src="http://szjuanxin.com/uploads/160621/160621/160621/1-160621145G31B.jpg" width="400" height="350">
 </p>
