@@ -1,4 +1,4 @@
-# **Team Information**
+# **Bio Data**
 
 ## **Student 1**:
 ### Image: Link URL
